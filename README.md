@@ -52,13 +52,16 @@ This procedure yields a system where each integral can be solved with the MLAE i
 The file `method_of_lines.py` is the main research file. It  contains the approximation procedure, integration loop, initial conditions, convergece study, repeated MoL experiments,  as well as the study regarding the fraction of the integral supplied by the quantum estimate. 
 
 ## Quantum Integration
-The file `quantum_integration.py` includes the circuit-based MLAE implementation, which contains the construction of each operator, the normalisation function, the repeated individual integration experiments and a function to sketch the quantum circuit. 
+The file `quantum_integration.py` includes the circuit-based MLAE implementation, which contains the construction of each operator, the normalisation function, the repeated individual integration experiments and a function to sketch the quantum circuit.
+##### Integration Accuracy Test 
+The file  `quantum_integral_tests.py` carries out circuit-based MLAE integration  over a given range of trial values and benchmarks the results against a given analytical solution. 
 
 ## Binomial Emulator 
 The file `binom_quantum_integration.py` includes the binomial-emulator based MLAE implementation and also contains a verification that the underlying probability distribution is the same as its circuit-based counterpart. 
 
-## Auxilliary Files 
+## Auxilliary Files  
 These files are less important: 
 - `circuit_emulator_hypothesis_test.py` conducts a two-sample  Kolmogorov-Smirnov test to ensure that the emulator and circuit MLAE implementations sample from the same underlying probability distributions.
 - `circuit_resources_estimation.py` estimates the quantities of application for each native gate required for each application of the Grover operator. 
-- `histogram_plotter.py` helps plot histograms. 
+- `histogram_plotter.py` helps plot histograms.
+- `figures` is the destination folder for figure generation of all the scripts.  
